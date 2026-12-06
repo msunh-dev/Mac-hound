@@ -1,0 +1,18 @@
+# macOS & Editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Build & Local Working Artifacts
+.tmp/
+*.app/
+build/
+.build/
+
+# Local Runtime State
+config.json
+blackbox-ring.log
+blackbox-state.json
+freeze-ledger.json
+burst-frozen.json
